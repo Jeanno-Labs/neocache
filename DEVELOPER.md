@@ -39,7 +39,7 @@ This will:
 
 
 ## To start contributing
-1. Read https://github.com/Jeanno/neocache/discussions/1 to learn about the road map
+1. Read https://github.com/Jeanno-Labs/neocache/discussions/1 to learn about the road map
 2. Start a discussion before writting any code to get clarification and alignment on the direction.
     - The discussion does not have to be long. It can be iterated multiple times to get to its final form.
 4. Create a pull request

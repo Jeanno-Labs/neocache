@@ -19,7 +19,7 @@
   ],
   "author": "jeanno",
   "license": "ISC",
-  "homepage": "https://github.com/Jeanno/neocache",
+  "homepage": "https://github.com/Jeanno-Labs/neocache",
   "devDependencies": {
     "@types/jest": "^29.4.0",
     "@typescript-eslint/eslint-plugin": "^5.30.6",
